@@ -1,0 +1,330 @@
+.zones-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.zones-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 1100px) {
+  .zones-grid {
+    grid-template-columns: minmax(430px, 490px) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.zones-grid.zones-grid--single {
+  grid-template-columns: 1fr;
+}
+
+.zones-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.zones-form-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-obsidian, #080808);
+}
+
+.zones-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zones-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.zones-list-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zones-list-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.zones-list-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-obsidian, #080808);
+}
+
+.zones-badge-count {
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  background-color: var(--color-mist, #f0f0f0);
+  color: var(--color-slate, #5a5a5a);
+  padding: 2px 8px;
+  border-radius: var(--radius-tags, 4px);
+  border: 1px solid var(--color-ash-border, #d8d8d8);
+}
+
+.zones-loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  gap: 10px;
+  color: var(--color-slate, #5a5a5a);
+}
+
+.zones-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-cards, 8px);
+  border: 1px solid var(--color-ash-border, #d8d8d8);
+}
+
+.zones-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 14px;
+}
+
+.zones-table th {
+  background-color: var(--color-mist, #f0f0f0);
+  color: var(--color-slate, #5a5a5a);
+  padding: 10px 14px;
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 1px solid var(--color-ash-border, #d8d8d8);
+}
+
+.zones-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-ash-border, #d8d8d8);
+  color: var(--color-obsidian, #080808);
+  vertical-align: middle;
+}
+
+.zones-table tr:last-child td {
+  border-bottom: none;
+}
+
+.zones-table tr:hover td {
+  background-color: #fafafa;
+}
+
+.zones-table__name {
+  font-weight: 500;
+  color: var(--color-obsidian, #080808);
+}
+
+.zones-table__date {
+  color: var(--color-slate, #5a5a5a);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.zones-table th:last-child,
+.zones-table__actions {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.zones-table__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.zones-table__demand {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-slate, #5a5a5a);
+  white-space: nowrap;
+}
+
+.zones-table__demand strong {
+  color: var(--color-obsidian, #080808);
+  font-weight: 600;
+}
+
+.zones-table__demand-empty {
+  color: var(--color-slate, #5a5a5a);
+}
+
+.zones-detail-region {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.zones-detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-color: var(--color-ash-border, #d8d8d8);
+}
+
+.zones-detail-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zones-detail-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-obsidian, #080808);
+}
+
+.zones-detail-card__hero {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-tags, 4px);
+  background: var(--color-mist, #f0f0f0);
+  border: 1px solid var(--color-ash-border, #d8d8d8);
+}
+
+.zones-detail-card__hero-text {
+  min-width: 0;
+}
+
+.zones-detail-card__kicker {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-webflow-blue, #146ef5);
+}
+
+.zones-detail-card__name {
+  margin: 2px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-obsidian, #080808);
+}
+
+.zones-detail-card__stats {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--color-slate, #5a5a5a);
+  font-variant-numeric: tabular-nums;
+}
+
+.zones-detail-card__stats strong {
+  color: var(--color-obsidian, #080808);
+  font-weight: 600;
+}
+
+.zones-detail-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin: 0;
+}
+
+@media (min-width: 720px) {
+  .zones-detail-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.zones-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+}
+
+.zones-detail-item dt {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-slate, #5a5a5a);
+}
+
+.zones-detail-item dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-obsidian, #080808);
+  word-break: break-word;
+}
+
+.zones-detail-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Editor de cobertura */
+.zones-coverage {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zones-coverage__radius {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zones-coverage__radius input[type="range"] {
+  width: 100%;
+}
+
+.zones-coverage__hint {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-slate, #5a5a5a);
+}
+
+.zones-form__hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #5b6472);
+}
+
+.zones-status {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.zones-status--active {
+  background: rgba(5, 150, 105, 0.14);
+  color: #047857;
+}
+
+.zones-status--inactive {
+  background: rgba(107, 114, 128, 0.16);
+  color: #4b5563;
+}
+
+.zones-table__row--inactive .zones-table__name,
+.zones-table__row--inactive .zones-table__coverage {
+  opacity: 0.6;
+}

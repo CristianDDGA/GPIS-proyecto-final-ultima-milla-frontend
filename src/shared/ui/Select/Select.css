@@ -1,0 +1,86 @@
+.ui-select-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.ui-select-label {
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-obsidian, #080808);
+}
+
+.ui-select-required-mark {
+  color: var(--color-error, #b42318);
+}
+
+.ui-select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.ui-select-control {
+  width: 100%;
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 40px;
+  padding: 9px 12px;
+  border-radius: var(--radius-inputs, 4px);
+  border: 1px solid var(--color-ash-border, #d8d8d8);
+  background-color: var(--color-pure-white, #ffffff);
+  color: var(--color-obsidian, #080808);
+  outline: none;
+  cursor: pointer;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.ui-select-control:hover:not(:disabled) {
+  border-color: var(--color-smoke, #bdbdbd);
+}
+
+.ui-select-control:focus-visible {
+  border-color: var(--color-webflow-blue, #146ef5);
+  box-shadow: 0 0 0 3px rgba(20, 110, 245, 0.16);
+}
+
+.ui-select-control:disabled {
+  background-color: var(--color-mist, #f0f0f0);
+  color: var(--color-slate, #5a5a5a);
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.ui-select-field--error .ui-select-control {
+  border-color: var(--color-error, #b42318);
+}
+
+.ui-select-field--error .ui-select-control:focus-visible {
+  border-color: var(--color-error, #b42318);
+  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.14);
+}
+
+.ui-select-message {
+  margin: 0;
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ui-select-message--error {
+  color: var(--color-error, #b42318);
+  font-weight: 500;
+}
+
+.ui-select-message--helper {
+  color: var(--color-slate, #5a5a5a);
+}

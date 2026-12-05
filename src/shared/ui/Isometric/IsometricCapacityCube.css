@@ -1,0 +1,131 @@
+/* ============================================================================
+   IsometricCapacityCube · Paleta Webflow Studio (DESIGN.md)
+   Usa exclusivamente #ffffff, #f0f0f0, #d8d8d8, #146ef5, #6ca7ff, #60ed76 y #ffa666.
+   ========================================================================== */
+
+.iso-cube {
+  --slot-top-from: var(--color-mercury-tint, #6ca7ff);
+  --slot-left: #3b88fa;
+  --slot-right: var(--color-webflow-blue, #146ef5);
+  --pad-top: var(--color-pure-white, #ffffff);
+  --pad-left: var(--color-mist, #f0f0f0);
+  --pad-right: #e2e2e2;
+
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 8px;
+  border-radius: var(--radius-tags, 4px);
+  background-color: var(--color-pure-white, #ffffff);
+  border: 1px solid var(--color-ash-border, #d8d8d8);
+}
+
+.iso-cube__svg {
+  display: block;
+  width: 68px;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.iso-cube__face {
+  stroke-linejoin: round;
+  stroke-width: 1px;
+  stroke: var(--color-ash-border, #d8d8d8);
+  vector-effect: non-scaling-stroke;
+}
+
+.iso-cube__slot .iso-cube__face--top {
+  fill: var(--color-pure-white, #ffffff);
+}
+
+.iso-cube__slot .iso-cube__face--left {
+  fill: var(--color-mist, #f0f0f0);
+}
+
+.iso-cube__slot .iso-cube__face--right {
+  fill: #e5e5e5;
+}
+
+.iso-cube__slot--filled .iso-cube__face {
+  stroke: rgba(8, 8, 8, 0.16);
+}
+
+.iso-cube__slot--filled .iso-cube__face--top {
+  fill: var(--slot-top-from);
+}
+
+.iso-cube__slot--filled .iso-cube__face--left {
+  fill: var(--slot-left);
+}
+
+.iso-cube__slot--filled .iso-cube__face--right {
+  fill: var(--slot-right);
+}
+
+.iso-cube__pad.iso-cube__face--top {
+  fill: var(--pad-top);
+}
+
+.iso-cube__pad.iso-cube__face--left {
+  fill: var(--pad-left);
+}
+
+.iso-cube__pad.iso-cube__face--right {
+  fill: var(--pad-right);
+}
+
+.iso-cube__caption {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin: 0;
+}
+
+.iso-cube__count {
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-obsidian, #080808);
+}
+
+.iso-cube__separator {
+  color: var(--color-slate, #5a5a5a);
+  padding: 0 1px;
+}
+
+.iso-cube__unit {
+  font-family: var(--font-wf-visual-sans-variable, 'Inter', sans-serif);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-slate, #5a5a5a);
+}
+
+/* Estados operativos con la paleta de microilustración de DESIGN.md */
+.iso-cube--planificada {
+  --slot-top-from: var(--color-mercury-tint, #6ca7ff);
+  --slot-left: var(--color-webflow-blue, #146ef5);
+  --slot-right: var(--color-indigo-ink, #1366e2);
+}
+
+.iso-cube--asignada,
+.iso-cube--en_curso {
+  --slot-top-from: var(--color-apricot-glow, #ffa666);
+  --slot-left: #f08842;
+  --slot-right: #d46d28;
+}
+
+.iso-cube--completada,
+.iso-cube--entregado {
+  --slot-top-from: var(--color-mint-pulse, #60ed76);
+  --slot-left: #38d252;
+  --slot-right: #1fb03a;
+}
+
+.iso-cube--cancelada {
+  --slot-top-from: var(--color-mist, #f0f0f0);
+  --slot-left: #dcdcdc;
+  --slot-right: var(--color-smoke, #bdbdbd);
+}
